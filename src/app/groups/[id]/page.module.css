@@ -1,0 +1,259 @@
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  gap: 16px;
+}
+
+.headerLeft {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.backBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-glass);
+  border: 1px solid var(--border-color);
+  color: var(--text-secondary);
+  transition: all var(--transition-fast);
+  text-decoration: none;
+  margin-top: 4px;
+}
+
+.backBtn:hover {
+  background: var(--bg-glass-hover);
+  color: var(--text-primary);
+}
+
+.headerActions {
+  display: flex;
+  gap: 8px;
+}
+
+.members {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.memberChip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px 4px 4px;
+  background: var(--bg-glass);
+  border: 1px solid var(--border-color);
+  border-radius: 20px;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.tabContent {
+  animation: fadeIn 0.3s ease;
+}
+
+/* Expenses */
+.expenseList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.expenseItem {
+  padding: 16px;
+}
+
+.expenseItem:hover {
+  transform: none;
+}
+
+.expenseTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.expenseInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.expenseDesc {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.expenseMeta {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.expenseRight {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+}
+
+.expenseAmount {
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--accent-primary-light);
+}
+
+.expenseBottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 10px;
+  border-top: 1px solid var(--border-color);
+}
+
+.splitDetails {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.splitChip {
+  font-size: 11px;
+  padding: 2px 8px;
+  background: var(--bg-glass);
+  border-radius: 12px;
+  color: var(--text-secondary);
+}
+
+/* Balances */
+.balanceList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.balanceCard {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px;
+}
+
+.balanceCard:hover {
+  transform: none;
+}
+
+.balanceLeft {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.balanceName {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.balanceStatus {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.balanceAmount {
+  font-size: 22px;
+  font-weight: 800;
+}
+
+/* Settlements */
+.settlementInfo {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin-bottom: 16px;
+}
+
+.settlementList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.settlementCard {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+}
+
+.settlementCard:hover {
+  transform: none;
+}
+
+.settlementFrom,
+.settlementTo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+}
+
+.settlementTo {
+  justify-content: flex-end;
+}
+
+.settlementName {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.settlementArrow {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  color: var(--accent-primary-light);
+  padding: 0 16px;
+}
+
+.settlementAmount {
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--accent-primary-light);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@media (max-width: 600px) {
+  .header {
+    flex-direction: column;
+  }
+  .headerActions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+  .settlementCard {
+    flex-direction: column;
+    gap: 12px;
+  }
+  .settlementFrom, .settlementTo {
+    justify-content: center;
+  }
+  .settlementArrow {
+    flex-direction: row;
+    padding: 0;
+  }
+}
